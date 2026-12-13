@@ -1,6 +1,6 @@
 # Insurance API (Hexagonal Architecture)
 
-[![CI](https://github.com/lesmoraes96/demo-api/actions/workflows/ci.yml/badge.svg)](https://github.com/lesmoraes96/demo-api/actions/workflows/ci.yml)
+[![CI](https://github.com/lesmoraes96/insurance-api-hexagonal/actions/workflows/ci.yml/badge.svg)](https://github.com/lesmoraes96/insurance-api-hexagonal/actions/workflows/ci.yml)
 
 A small REST API for managing insurance policies, built with **Java 17** and **Spring Boot 3.4** to practice and demonstrate **ports and adapters (hexagonal) architecture**. It offers CRUD for policies, a premium calculation per policy, and the total premium of claimed policies grouped by month.
 
@@ -52,8 +52,8 @@ Policy fields: `policyNumber`, `holderName`, `startDate`, `endDate`, `claimDate`
 Requirements: JDK 17.
 
 ```bash
-git clone https://github.com/lesmoraes96/demo-api.git
-cd demo-api
+git clone https://github.com/lesmoraes96/insurance-api-hexagonal.git
+cd insurance-api-hexagonal
 ./mvnw spring-boot:run
 ```
 
